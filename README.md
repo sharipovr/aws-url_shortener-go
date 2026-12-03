@@ -1,8 +1,8 @@
 # AWS URL Shortener (Go)
 
-Serverless URL shortener built with AWS Lambda, API Gateway, and DynamoDB.
+[![CI](https://github.com/sharipovr/aws-url_shortener-go/actions/workflows/ci.yml/badge.svg)](https://github.com/sharipovr/aws-url_shortener-go/actions/workflows/ci.yml)
 
-**Go version** — see also [Python version](../aws-url_shortener).
+Serverless URL shortener built with AWS Lambda, API Gateway, and DynamoDB.
 
 ## Architecture
 

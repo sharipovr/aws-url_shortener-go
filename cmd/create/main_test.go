@@ -68,4 +68,3 @@ func TestIsValidURL(t *testing.T) {
 		})
 	}
 }
-

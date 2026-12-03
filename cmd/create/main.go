@@ -153,4 +153,3 @@ func handler(ctx context.Context, request events.APIGatewayProxyRequest) (events
 func main() {
 	lambda.Start(handler)
 }
-
